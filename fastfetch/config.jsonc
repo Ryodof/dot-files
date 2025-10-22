@@ -1,0 +1,44 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "source": "arch_small",
+    "padding": {
+      "top": 1,
+    },
+  },
+  "display": {
+    "separator": "  ",
+  },
+  "modules": [
+    "break",
+    "title",
+    {
+      "type": "os",
+      "key": "󰣇  ",
+      "keyColor": "34",
+    },
+    {
+      "type": "kernel",
+      "key": "  ",
+      "keyColor": "34",
+    },
+    {
+      "type": "packages",
+      "format": "{} (pacman)",
+      "key": "  ",
+      "keyColor": "34",
+    },
+    {
+      "type": "uptime",
+      "format": "{2}h {3}m",
+      "key": "  ",
+      "keyColor": "34",
+    },
+    {
+      "type": "memory",
+      "key": "  ",
+      "keyColor": "34",
+    },
+    "break",
+  ],
+}
